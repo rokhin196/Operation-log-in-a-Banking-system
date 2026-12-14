@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Banking Operation Log</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Banking Operation Log</h1>
+
+<h2>Add / Edit Operation</h2>
+
+<input type="hidden" id="operationId">
+
+<input type="number" id="accountId" placeholder="Account ID">
+
+<select id="operationType">
+    <option value="DEPOSIT">Deposit</option>
+    <option value="WITHDRAWAL">Withdrawal</option>
+    <option value="TRANSFER">Transfer</option>
+</select>
+
+<input type="number" id="amount" placeholder="Amount">
+
+<input type="text" id="description" placeholder="Description">
+
+<button onclick="saveOperation()">Save Operation</button>
+
+<h2>Operation History</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Account</th>
+        <th>Type</th>
+        <th>Amount</th>
+        <th>Description</th>
+        <th>Actions</th>
+    </tr>
+    </thead>
+
+    <tbody id="operations"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
